@@ -1,0 +1,51 @@
+<html>
+    <head>
+        <title>Parking slot allocation</title>
+    </head>
+    <body>
+        <h2>Parking Slot Allocation</h2>
+        vehicle number: <input type="text" id="vno">
+        vehicle type:<select id="type">
+            <option value="car">Car</option>
+            <option value="bus">Bus</option>
+            <option value="bike">Bike</option>
+        </select> 
+        slot: <input type="text" id="slot">
+        <button onclick="allocate()">Allocate</button>
+        <div id="results"></div>
+       <script>
+        function allocate() {
+            var vno = document.getElementById("vno").value;
+            var type = document.getElementById("type").value;
+            var slot = document.getElementById("slot").value;
+            if (vno=="" || type=="" || slot=="") {
+                document.getElementById("results").innerHTML = "Please provide all details";
+            } else {
+                document.getElementById("results").innerHTML = "Parking allocated successfully<br>" +
+                    "Vehicle no: " + vno + "<br>Type: " + type + "<br>Slot: " + slot;
+
+            }
+            let v="Arun"
+            console.log(v.toLowerCase());
+            console.log(v.toUpperCase());
+            console.log(v.length);
+            console.log(v.charAt(2));
+            console.log(v.indexOf("u"));
+            console.log(v.slice(1,3));
+            console.log(v.replace("A","H"));
+            let today = new Date();
+            console.log(today.getDate());
+            console.log(today.getFullYear());  
+            console.log(today.getDay());
+            console.log(today.getHours());
+            console.log(today.toDateString());
+            console.log(today.toLocaleTimeString());  
+            console.log(Math.sqrt(16));
+            let marks = 70;
+            var result=marks>=50?"pass":"fail";
+            console.log(result);
+        }
+
+       </script>
+    </body>
+</html>

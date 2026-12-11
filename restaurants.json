@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Spice Garden","category": "South Indian",
+    "location": "Vijayawada"
+  },
+  {
+    "name": "Food Palace","category": "North Indian","location": "Hyderabad"
+  },
+  {
+    "name": "Pizza Corner","category": "Fast Food","location": "Coimbatore"
+  },
+  {
+    "name": "Tasty Bites","category": "Chinese","location": "Chennai"
+  },
+  {
+    "name": "Green Leaf","category": "Vegetarian","location": "Madurai"
+  }
+]
